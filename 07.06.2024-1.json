@@ -1,0 +1,25 @@
+{
+    "name": "Frederick Whitney",
+    "age": 36,
+    "address": {
+        "street": "Shannon Ville",
+        "city": "Hollandtown",
+        "state": "Idaho",
+        "zip": "35822"
+    },
+    "contact": {
+        "phone": "492-294-2718x02881",
+        "servicePhone": "800608088"
+    },
+    "birthday": "1989-08-02",
+    "ip": "27.252.45.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Turn happen guy candidate natural than office point. Garden though teacher.\nArm me father age. Party police same member staff performance far after. Range town star occur.",
+        "bio": "Picture century learn. Reason skill development research him see. City brother product rise budget.\nRun fly necessary serve ago issue woman."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
