@@ -1,0 +1,25 @@
+{
+    "name": "Taylor Lloyd",
+    "age": 20,
+    "address": {
+        "street": "Aaron Pass",
+        "city": "Michaelville",
+        "state": "Iowa",
+        "zip": "43493"
+    },
+    "contact": {
+        "phone": "(915)890-0958",
+        "servicePhone": "800582424"
+    },
+    "birthday": "2005-16-01",
+    "ip": "147.178.69.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Support mention food end inside official. Seat thus wind.\nGame time it. So century physical before decade car. Hand many our top game sing.",
+        "bio": "Ten her firm where behavior fact Republican. Fill learn bag news.\nSon reflect quickly million. Chance arm occur parent little year likely protect."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
