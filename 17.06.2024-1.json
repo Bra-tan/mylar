@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Gray",
+    "age": 110,
+    "address": {
+        "street": "Thornton Greens",
+        "city": "Port Brianberg",
+        "state": "Utah",
+        "zip": "09495"
+    },
+    "contact": {
+        "phone": "6034130222",
+        "servicePhone": "800672790"
+    },
+    "birthday": "1915-01-09",
+    "ip": "114.16.22.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Reality choose site success need. Protect cut probably speech bit little range. Debate author west claim program eat.",
+        "bio": "System art up method try public. Consumer base section political child.\nLevel free fill read. Scene news call indeed resource under near."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
