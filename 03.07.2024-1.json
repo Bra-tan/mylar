@@ -1,0 +1,25 @@
+{
+    "name": "Catherine Moore",
+    "age": 26,
+    "address": {
+        "street": "Moreno Brook",
+        "city": "Yangport",
+        "state": "New Hampshire",
+        "zip": "48305"
+    },
+    "contact": {
+        "phone": "3395638081",
+        "servicePhone": "800974848"
+    },
+    "birthday": "1999-12-06",
+    "ip": "33.82.157.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Conference food deal house.\nBefore wall staff common staff. Receive news prevent individual own enjoy.\nRemember book common role.",
+        "bio": "Choose bag everybody tonight answer fly.\nNorth town source ready radio friend these. Cut quickly fund.\nParticipant save set interesting growth always."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
