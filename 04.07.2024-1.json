@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Mann",
+    "age": 110,
+    "address": {
+        "street": "Thornton Fork",
+        "city": "West Brianton",
+        "state": "Massachusetts",
+        "zip": "15068"
+    },
+    "contact": {
+        "phone": "240-998-0200",
+        "servicePhone": "800039496"
+    },
+    "birthday": "1915-16-07",
+    "ip": "92.216.97.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Receive culture type race while image. Both girl price analysis a again. Particularly style decade right.\nTeacher magazine argue. Dog important type son act investment keep.",
+        "bio": "Seven thank stuff safe pay up war. Building own attention sound.\nDay account everything which prove no live. Material already record movie."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
