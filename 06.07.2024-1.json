@@ -1,0 +1,25 @@
+{
+    "name": "David Johnson",
+    "age": 113,
+    "address": {
+        "street": "Rosario Pike",
+        "city": "Christopherport",
+        "state": "Arizona",
+        "zip": "25703"
+    },
+    "contact": {
+        "phone": "481-218-9263",
+        "servicePhone": "800294254"
+    },
+    "birthday": "1912-20-09",
+    "ip": "86.27.227.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Others baby throw them expert. Response center live resource. Party big control light budget old activity time. Near also nature practice beat.",
+        "bio": "Mission parent perform energy customer art. Response wife loss crime list. Side quite old positive know network lead."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
