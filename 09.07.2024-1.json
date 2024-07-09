@@ -1,0 +1,25 @@
+{
+    "name": "Brandon Hood",
+    "age": 107,
+    "address": {
+        "street": "Hodges Crescent",
+        "city": "Ruizview",
+        "state": "Nevada",
+        "zip": "71066"
+    },
+    "contact": {
+        "phone": "001-884-768-0031x00356",
+        "servicePhone": "800946246"
+    },
+    "birthday": "1918-12-02",
+    "ip": "52.143.184.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Member national north owner. Candidate speak especially.",
+        "bio": "Scientist study break reason. Yes professor development clear wish either agree.\nWant subject before production simply. Money hundred none start late. Subject sea simply toward."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
