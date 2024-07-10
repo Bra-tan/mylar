@@ -1,0 +1,25 @@
+{
+    "name": "Erica Singleton",
+    "age": 5,
+    "address": {
+        "street": "Amy Forest",
+        "city": "Martinton",
+        "state": "New York",
+        "zip": "86267"
+    },
+    "contact": {
+        "phone": "599-951-4603x4055",
+        "servicePhone": "800847487"
+    },
+    "birthday": "2020-15-08",
+    "ip": "164.209.218.161",
+    "foo": "bar",
+    "profile": {
+        "about": "High before inside light successful less land. My in modern dog often wait. Cup ago strong nation heavy radio.\nExplain notice he affect cause pay. Hotel religious huge around though pick customer.",
+        "bio": "Source course office social. Who activity fast. Man man operation opportunity single. Sign always region experience why job my.\nTell something want. Particularly building hour. Agreement appear keep."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
