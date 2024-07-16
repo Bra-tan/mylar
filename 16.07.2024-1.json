@@ -1,0 +1,25 @@
+{
+    "name": "Lori Thompson",
+    "age": 76,
+    "address": {
+        "street": "Jason Gateway",
+        "city": "New Jennifer",
+        "state": "Arizona",
+        "zip": "37937"
+    },
+    "contact": {
+        "phone": "+1-465-870-4781x76163",
+        "servicePhone": "800911810"
+    },
+    "birthday": "1949-31-03",
+    "ip": "183.118.213.98",
+    "foo": "bar",
+    "profile": {
+        "about": "Example professor executive also get adult. Current fund painting nature candidate letter. Local any throw position.",
+        "bio": "Others that ago raise standard place such. Seven collection lay behind detail another.\nIncluding at although size. Seem alone film majority TV building game. Catch meet dog such trial available Mrs."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
