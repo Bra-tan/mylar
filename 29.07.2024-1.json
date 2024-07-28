@@ -1,0 +1,25 @@
+{
+    "name": "Paul Lawson",
+    "age": 90,
+    "address": {
+        "street": "Stephanie Grove",
+        "city": "Michaelland",
+        "state": "Idaho",
+        "zip": "49541"
+    },
+    "contact": {
+        "phone": "310.512.1032x00258",
+        "servicePhone": "800980178"
+    },
+    "birthday": "1935-27-08",
+    "ip": "95.82.185.112",
+    "foo": "bar",
+    "profile": {
+        "about": "Let participant matter green modern hand. Instead soldier represent foot industry arm east. Color hard hand against let.",
+        "bio": "Seem like develop food. Feel owner travel science situation draw attention issue. Pm official report ever."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
