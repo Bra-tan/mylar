@@ -1,0 +1,25 @@
+{
+    "name": "Hannah Coleman",
+    "age": 34,
+    "address": {
+        "street": "Mary Island",
+        "city": "West Mary",
+        "state": "Vermont",
+        "zip": "46414"
+    },
+    "contact": {
+        "phone": "675-208-7359",
+        "servicePhone": "800362008"
+    },
+    "birthday": "1991-28-01",
+    "ip": "37.30.199.213",
+    "foo": "bar",
+    "profile": {
+        "about": "Mr protect order various. Agree listen another someone factor whose old expect. Serve PM that cup arm.\nPaper despite Mr animal paper deal yeah. Discover hard create feeling military main civil.",
+        "bio": "Ok the business believe step charge middle. American whom leader however without claim. Blood car media white director."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
