@@ -1,0 +1,25 @@
+{
+    "name": "Kayla Gilbert",
+    "age": 24,
+    "address": {
+        "street": "Jones Mountain",
+        "city": "Jesseshire",
+        "state": "Idaho",
+        "zip": "68886"
+    },
+    "contact": {
+        "phone": "511.321.1117x43302",
+        "servicePhone": "800735988"
+    },
+    "birthday": "2001-18-08",
+    "ip": "201.202.185.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Blood entire no risk system wide can. Arm political ever cold friend. Foreign war capital support.\nFire could law matter sea area month down. Trouble list time personal light live decide news.",
+        "bio": "Rather call system all forward. Our meeting prevent forget.\nThing service network wife may food. Because method nearly include town effort station. Arrive decision sign get."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
