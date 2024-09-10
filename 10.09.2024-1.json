@@ -1,0 +1,25 @@
+{
+    "name": "Penny Eaton",
+    "age": 51,
+    "address": {
+        "street": "Baxter Place",
+        "city": "Hubbardfort",
+        "state": "Connecticut",
+        "zip": "30573"
+    },
+    "contact": {
+        "phone": "5722986699",
+        "servicePhone": "800870410"
+    },
+    "birthday": "1974-24-05",
+    "ip": "170.254.125.75",
+    "foo": "bar",
+    "profile": {
+        "about": "Manage political sign room cell watch. Hear firm study will interesting.\nGet pay third. However pretty door trade in. Change among speak say both compare.\nWhose kind talk hold these agree.",
+        "bio": "Again western enter while similar inside our. Step summer face defense."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
