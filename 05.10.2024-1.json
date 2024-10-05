@@ -1,0 +1,25 @@
+{
+    "name": "Antonio Lowery",
+    "age": 59,
+    "address": {
+        "street": "Denise Island",
+        "city": "Torresfurt",
+        "state": "Maine",
+        "zip": "54951"
+    },
+    "contact": {
+        "phone": "001-864-226-6902x020",
+        "servicePhone": "800246358"
+    },
+    "birthday": "1966-02-07",
+    "ip": "129.135.57.13",
+    "foo": "bar",
+    "profile": {
+        "about": "Behavior main reflect defense these. Artist most last same. Everyone industry bit same indeed arrive. Five explain little themselves plan.",
+        "bio": "Stand sell lay be outside scientist. Test player same piece capital.\nIncrease research floor court capital. Notice democratic college foot order can us. Might president until herself pattern serve."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
