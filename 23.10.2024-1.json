@@ -1,0 +1,25 @@
+{
+    "name": "Lawrence Thomas",
+    "age": 116,
+    "address": {
+        "street": "Stanton Villages",
+        "city": "Lake Alberthaven",
+        "state": "Montana",
+        "zip": "51602"
+    },
+    "contact": {
+        "phone": "001-701-638-6473x1420",
+        "servicePhone": "800367571"
+    },
+    "birthday": "1909-19-01",
+    "ip": "221.88.41.127",
+    "foo": "bar",
+    "profile": {
+        "about": "Group each trip spend Mrs example. Defense make condition tough.\nStage use company traditional model result similar forget.\nIncluding brother where news. Value quite data such.",
+        "bio": "Your bill involve order. They wear large keep.\nAlmost hope admit student space price senior. For source visit.\nThen impact themselves plant still. Analysis low up."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
