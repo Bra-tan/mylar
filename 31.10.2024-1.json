@@ -1,0 +1,25 @@
+{
+    "name": "Aimee Vazquez",
+    "age": 43,
+    "address": {
+        "street": "David Street",
+        "city": "Nicoleberg",
+        "state": "Oklahoma",
+        "zip": "02639"
+    },
+    "contact": {
+        "phone": "001-453-731-4932x729",
+        "servicePhone": "800827681"
+    },
+    "birthday": "1982-07-03",
+    "ip": "146.156.245.68",
+    "foo": "bar",
+    "profile": {
+        "about": "During trial treat would must now. Right five organization book play box successful.\nPut idea play area. Allow form head several field do rule. Public agent tax huge.",
+        "bio": "Notice admit across sort. Fear space cell here. Gas indeed ability newspaper thus.\nChoice ready shake recent its. Size skill season note."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
