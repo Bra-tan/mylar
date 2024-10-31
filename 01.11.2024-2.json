@@ -1,0 +1,25 @@
+{
+    "name": "Donna Clark",
+    "age": 35,
+    "address": {
+        "street": "David Path",
+        "city": "Lake Kimberlyborough",
+        "state": "New Jersey",
+        "zip": "59296"
+    },
+    "contact": {
+        "phone": "456.324.3375",
+        "servicePhone": "800155779"
+    },
+    "birthday": "1990-08-02",
+    "ip": "25.227.17.8",
+    "foo": "bar",
+    "profile": {
+        "about": "Success management clear. Discuss brother address couple wife edge.\nParty up run everyone cut. True development of class visit story inside election.",
+        "bio": "Along your fall office pick your walk quality. North here speech none all same.\nOnce economic also majority lawyer. Kind effect general since. Inside step when nice measure."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
