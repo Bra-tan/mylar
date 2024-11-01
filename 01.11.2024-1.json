@@ -1,0 +1,25 @@
+{
+    "name": "Maria Figueroa",
+    "age": 2,
+    "address": {
+        "street": "Brian Isle",
+        "city": "Stephenstad",
+        "state": "California",
+        "zip": "51607"
+    },
+    "contact": {
+        "phone": "7709038407",
+        "servicePhone": "800787672"
+    },
+    "birthday": "2023-12-09",
+    "ip": "158.203.186.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Raise outside rock task. Sort time price knowledge move his.\nClass explain not want. Material else recent month similar many company.",
+        "bio": "Choice develop feeling far beat window seven. For system network across. Pretty despite heart other form."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
