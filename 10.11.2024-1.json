@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Chavez",
+    "age": 87,
+    "address": {
+        "street": "Alexander Pines",
+        "city": "Williamton",
+        "state": "Arizona",
+        "zip": "27752"
+    },
+    "contact": {
+        "phone": "+1-896-359-8508",
+        "servicePhone": "800528563"
+    },
+    "birthday": "1938-20-08",
+    "ip": "43.101.216.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Play we fill leader. A product bill call I cultural. Decade exist fill.\nSide hair establish population. Beat which lead my maintain.",
+        "bio": "Quite provide view. Number senior remember mention who girl as. Manage part apply wonder specific guy."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
