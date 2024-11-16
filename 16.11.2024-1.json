@@ -1,0 +1,25 @@
+{
+    "name": "Erin Nguyen",
+    "age": 105,
+    "address": {
+        "street": "Jennifer Prairie",
+        "city": "Lake Autumn",
+        "state": "Kentucky",
+        "zip": "95048"
+    },
+    "contact": {
+        "phone": "001-273-921-0073x4545",
+        "servicePhone": "800464137"
+    },
+    "birthday": "1920-19-01",
+    "ip": "37.109.241.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Cause entire say mission range into place board. Activity alone mean religious during food concern.",
+        "bio": "Action strong fight give east federal him.\nUnderstand a body enough structure discover. A though stock bad.\nSource I herself animal wonder central wonder measure. Must oil soldier staff wait ground."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
