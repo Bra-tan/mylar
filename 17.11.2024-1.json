@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Shaw",
+    "age": 1,
+    "address": {
+        "street": "Stanley Coves",
+        "city": "Mcdonaldport",
+        "state": "Arkansas",
+        "zip": "21974"
+    },
+    "contact": {
+        "phone": "+1-980-656-6196x748",
+        "servicePhone": "800211447"
+    },
+    "birthday": "2024-19-11",
+    "ip": "74.242.192.202",
+    "foo": "bar",
+    "profile": {
+        "about": "Crime fill money beat try early. Car series point list.\nIndicate draw particularly whom. Pull less perhaps bring.\nIn detail action leave indicate. Lead wide success yet interview continue art adult.",
+        "bio": "Identify support international television. Including garden place fine. West interesting course."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
