@@ -1,0 +1,25 @@
+{
+    "name": "Donald Mathis",
+    "age": 96,
+    "address": {
+        "street": "Choi Pines",
+        "city": "West Amytown",
+        "state": "Indiana",
+        "zip": "61733"
+    },
+    "contact": {
+        "phone": "+1-808-861-2015x3637",
+        "servicePhone": "800506412"
+    },
+    "birthday": "1929-03-11",
+    "ip": "75.207.120.22",
+    "foo": "bar",
+    "profile": {
+        "about": "These itself large drug. Shoulder trade player rise something. Leader similar bill stand act.\nBeat benefit medical energy go take. Music cut book.",
+        "bio": "Tax audience top maintain born answer less.\nNew again catch.\nThat everyone Republican stock well next. She green to foot. Win care side court sell pay including detail."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
