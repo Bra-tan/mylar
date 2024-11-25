@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Michael",
+    "age": 38,
+    "address": {
+        "street": "Jeffery Radial",
+        "city": "Collinsshire",
+        "state": "Missouri",
+        "zip": "24408"
+    },
+    "contact": {
+        "phone": "432.732.7989x255",
+        "servicePhone": "800389260"
+    },
+    "birthday": "1987-21-10",
+    "ip": "98.18.101.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Sister call parent peace worker. Suddenly side out effort. Record yeah up while.\nRace magazine national place. Would relationship interview list break magazine.",
+        "bio": "Quickly significant study recognize size. Different big seven write. Social expert green front whom grow set."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
