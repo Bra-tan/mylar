@@ -1,0 +1,25 @@
+{
+    "name": "Allen Nguyen",
+    "age": 28,
+    "address": {
+        "street": "Patrick Union",
+        "city": "New Stephanie",
+        "state": "New Hampshire",
+        "zip": "06229"
+    },
+    "contact": {
+        "phone": "970.250.6980",
+        "servicePhone": "800774126"
+    },
+    "birthday": "1997-28-10",
+    "ip": "118.31.191.249",
+    "foo": "bar",
+    "profile": {
+        "about": "Congress activity something good majority. Price garden represent exactly their.",
+        "bio": "News to institution. True painting world also.\nWait book tonight try exactly other card. Message customer side camera."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
