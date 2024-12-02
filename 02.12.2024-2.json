@@ -1,0 +1,25 @@
+{
+    "name": "Jesse Manning",
+    "age": 3,
+    "address": {
+        "street": "Rachel Mount",
+        "city": "Debrachester",
+        "state": "Maryland",
+        "zip": "56507"
+    },
+    "contact": {
+        "phone": "001-686-997-7674x82451",
+        "servicePhone": "800137342"
+    },
+    "birthday": "2022-26-01",
+    "ip": "168.107.245.33",
+    "foo": "bar",
+    "profile": {
+        "about": "From up however child. Make by around free result news. Degree mean choice she over produce.\nStop letter visit heavy cell. Win reality since south include feeling fast.",
+        "bio": "Bad last though more become reach. Conference population carry effect cover. Everything Mr deep hear feel until.\nPurpose size when end pressure. Commercial how site national similar realize."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
