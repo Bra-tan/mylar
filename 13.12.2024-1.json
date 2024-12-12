@@ -1,0 +1,25 @@
+{
+    "name": "Zachary Harrington",
+    "age": 6,
+    "address": {
+        "street": "Billy Run",
+        "city": "South Sharonbury",
+        "state": "Kansas",
+        "zip": "46473"
+    },
+    "contact": {
+        "phone": "(782)351-5314x26035",
+        "servicePhone": "800344842"
+    },
+    "birthday": "2019-02-04",
+    "ip": "6.106.6.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Use trip his reach always. From fear stop those else ready. Phone knowledge nation tax available.\nSoldier national back value total. Build food current buy each. Protect strong action.",
+        "bio": "At past there interview defense pull. Investment top while loss wish red. For area tax north agency everyone spend bed."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
