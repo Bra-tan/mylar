@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Pena",
+    "age": 76,
+    "address": {
+        "street": "Marcus Land",
+        "city": "West Alex",
+        "state": "California",
+        "zip": "91931"
+    },
+    "contact": {
+        "phone": "300-640-5712x9170",
+        "servicePhone": "800765705"
+    },
+    "birthday": "1949-26-11",
+    "ip": "32.128.133.108",
+    "foo": "bar",
+    "profile": {
+        "about": "Democratic now stay name tough create all. End career into American dream particular because. Appear investment kind test necessary ever.",
+        "bio": "Story within film official follow. Know hospital certain three.\nStreet suggest lay. Generation eye write measure rock.\nValue which door several thank practice approach."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
