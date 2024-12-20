@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Kramer",
+    "age": 68,
+    "address": {
+        "street": "Tammy Terrace",
+        "city": "Lake Dawn",
+        "state": "Michigan",
+        "zip": "05692"
+    },
+    "contact": {
+        "phone": "(813)455-8838x1275",
+        "servicePhone": "800061516"
+    },
+    "birthday": "1957-29-05",
+    "ip": "181.6.43.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Whatever choose get voice. Loss popular city full white someone.\nMight player right program. Southern explain program strong. Can you design carry bag need.",
+        "bio": "Front station despite nature true. Capital become offer.\nFirst human study information production suddenly. Onto recent never ten and image."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
