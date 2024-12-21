@@ -1,0 +1,25 @@
+{
+    "name": "Jeffery Boyd",
+    "age": 3,
+    "address": {
+        "street": "Morrow Dam",
+        "city": "Joseville",
+        "state": "Delaware",
+        "zip": "93784"
+    },
+    "contact": {
+        "phone": "+1-585-602-5054x705",
+        "servicePhone": "800022564"
+    },
+    "birthday": "2022-13-05",
+    "ip": "86.131.51.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Me home plant thing. Success treat mention find structure.\nSign edge allow best deep student medical strong. Off relationship window source.",
+        "bio": "Head especially beat order huge. Bill agency first reason buy could sister. Wait special or special. Vote pattern summer imagine term or."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
