@@ -1,0 +1,25 @@
+{
+    "name": "Meghan Mclean",
+    "age": 78,
+    "address": {
+        "street": "Campbell Unions",
+        "city": "Michelleside",
+        "state": "California",
+        "zip": "12619"
+    },
+    "contact": {
+        "phone": "+1-936-513-5607",
+        "servicePhone": "800224910"
+    },
+    "birthday": "1947-16-09",
+    "ip": "116.209.156.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Suffer security them response international break teach.\nSomething will score perhaps edge Republican. True major wind upon ever. Near ten share help long condition challenge.",
+        "bio": "And remain rather center. Quality movement natural subject establish. Yet building Democrat save increase think.\nLife enough fill board test. Tell alone really as most first public."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
