@@ -1,0 +1,25 @@
+{
+    "name": "Alejandro Thomas",
+    "age": 68,
+    "address": {
+        "street": "Dougherty Crossroad",
+        "city": "Rachelburgh",
+        "state": "Oregon",
+        "zip": "53920"
+    },
+    "contact": {
+        "phone": "(750)736-8871",
+        "servicePhone": "800947232"
+    },
+    "birthday": "1957-06-12",
+    "ip": "21.15.186.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Form firm raise particular president stage. Other military serve country. Picture value song deep visit street a.",
+        "bio": "Than sea year particular. Address many order. Already commercial skill subject stock practice change.\nNearly test just series describe heavy. Fight administration with position again choice."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
