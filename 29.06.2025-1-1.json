@@ -1,0 +1,25 @@
+{
+    "name": "Dalton Foster",
+    "age": 51,
+    "address": {
+        "street": "Matthew Canyon",
+        "city": "North Tony",
+        "state": "Minnesota",
+        "zip": "53404"
+    },
+    "contact": {
+        "phone": "001-381-869-1388x77173",
+        "servicePhone": "800391047"
+    },
+    "birthday": "1974-11-08",
+    "ip": "65.197.145.113",
+    "foo": "bar",
+    "profile": {
+        "about": "Player clearly woman your. Check size expert.\nCitizen along big fight sister. Child indeed notice per.\nArticle national space language once. Key seven southern beautiful five.",
+        "bio": "Hear example road serve page figure safe blood. Church rate require manager pattern.\nSeem special pull figure. Matter might work race tax fish."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
