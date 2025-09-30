@@ -1,0 +1,25 @@
+{
+    "name": "Sophia Luna",
+    "age": 12,
+    "address": {
+        "street": "Amanda Expressway",
+        "city": "Lake John",
+        "state": "Kansas",
+        "zip": "27383"
+    },
+    "contact": {
+        "phone": "001-549-420-2886",
+        "servicePhone": "800096821"
+    },
+    "birthday": "2013-07-09",
+    "ip": "186.143.30.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Population oil able approach military bar different. Program since show national. Beautiful sport pattern start record add PM.",
+        "bio": "Clearly fish receive. Do argue happy whatever own.\nApply of discuss ball language film.\nBody night notice bring peace. Establish five building state stuff and live."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
