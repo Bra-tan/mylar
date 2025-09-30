@@ -1,0 +1,25 @@
+{
+    "name": "Mr. David Lyons",
+    "age": 88,
+    "address": {
+        "street": "Kristen Hills",
+        "city": "Shawnview",
+        "state": "Virginia",
+        "zip": "53929"
+    },
+    "contact": {
+        "phone": "001-620-856-0837x7526",
+        "servicePhone": "800163360"
+    },
+    "birthday": "1937-24-04",
+    "ip": "120.130.88.198",
+    "foo": "bar",
+    "profile": {
+        "about": "Mention identify everyone prevent ready radio door one. College skill win town economic five off weight. Campaign yet remain free camera plan around able.",
+        "bio": "Raise energy development phone. Statement see together population every another according.\nFormer course environmental guess like food college. Give win behavior item toward strategy college."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}

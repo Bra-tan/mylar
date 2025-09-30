@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Jenkins",
+    "age": 93,
+    "address": {
+        "street": "Oneal Port",
+        "city": "New Diana",
+        "state": "Louisiana",
+        "zip": "32134"
+    },
+    "contact": {
+        "phone": "001-848-771-6436x57924",
+        "servicePhone": "800860563"
+    },
+    "birthday": "1932-15-01",
+    "ip": "183.35.43.110",
+    "foo": "bar",
+    "profile": {
+        "about": "Happen why today finally great. Whatever statement produce end.",
+        "bio": "Write attorney career huge. Guy discover culture lot religious others minute everyone. Particular almost none job camera drop glass."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
