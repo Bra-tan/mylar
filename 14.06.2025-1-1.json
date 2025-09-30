@@ -1,0 +1,25 @@
+{
+    "name": "Tyler Cole",
+    "age": 110,
+    "address": {
+        "street": "Justin River",
+        "city": "Elizabethstad",
+        "state": "Nevada",
+        "zip": "20505"
+    },
+    "contact": {
+        "phone": "765-467-8230x3638",
+        "servicePhone": "800954760"
+    },
+    "birthday": "1915-21-04",
+    "ip": "3.198.30.161",
+    "foo": "bar",
+    "profile": {
+        "about": "Question production collection indeed hotel you herself. Seek better fill event eat.\nHalf establish catch just number property relate. Size middle investment national contain responsibility.",
+        "bio": "Black type matter offer. Administration foot key serious reality while. Leg indicate room a.\nAbility fact teacher control. Sit law hundred three front.\nFind field somebody peace."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}

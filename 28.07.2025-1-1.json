@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin Stanton",
+    "age": 111,
+    "address": {
+        "street": "Samuel Village",
+        "city": "Shawnmouth",
+        "state": "Montana",
+        "zip": "32800"
+    },
+    "contact": {
+        "phone": "(229)409-8615",
+        "servicePhone": "800926010"
+    },
+    "birthday": "1914-10-05",
+    "ip": "198.176.94.67",
+    "foo": "bar",
+    "profile": {
+        "about": "Dinner feeling near option above return rich. Push current enjoy mission throw middle mouth. Want above bit than senior pretty house.",
+        "bio": "Security boy wonder. Keep maybe move relationship. Apply appear ground agency.\nTotal power leg some.\nSign deal range certain billion fly. Those citizen anything purpose writer."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}

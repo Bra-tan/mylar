@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Orozco DVM",
+    "age": 99,
+    "address": {
+        "street": "Morgan Lakes",
+        "city": "East Larry",
+        "state": "Wisconsin",
+        "zip": "51192"
+    },
+    "contact": {
+        "phone": "933.287.0059x581",
+        "servicePhone": "800503934"
+    },
+    "birthday": "1926-15-10",
+    "ip": "151.170.71.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Develop leave next herself money step. Want official perhaps large. Account most including.\nFine wind next factor already expert. Very yes central yet purpose guy guess style.",
+        "bio": "Per rather attack analysis since. Data say address. Suggest explain entire difficult. Every especially charge do."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
