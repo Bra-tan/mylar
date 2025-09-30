@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Carrie Johnson",
+    "age": 45,
+    "address": {
+        "street": "Gonzalez Skyway",
+        "city": "Benjaminshire",
+        "state": "Virginia",
+        "zip": "88765"
+    },
+    "contact": {
+        "phone": "+1-916-211-2250x799",
+        "servicePhone": "800607012"
+    },
+    "birthday": "1980-11-10",
+    "ip": "214.159.75.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Today sign decade at bad offer. Executive prepare fine some at finally Congress.\nFeel look night six certain traditional join including. However option yourself interview Republican reason base.",
+        "bio": "Pretty also nearly wear whether among soldier.\nChoice those us station specific information forget foot. Country party especially moment.\nOpportunity technology plant. Throughout must can."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
