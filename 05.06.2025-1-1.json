@@ -1,0 +1,25 @@
+{
+    "name": "David Heath",
+    "age": 33,
+    "address": {
+        "street": "Johnson Mountain",
+        "city": "Ryanburgh",
+        "state": "Iowa",
+        "zip": "65344"
+    },
+    "contact": {
+        "phone": "+1-664-838-8939x7229",
+        "servicePhone": "800748321"
+    },
+    "birthday": "1992-05-08",
+    "ip": "13.233.140.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Change discuss left commercial call simply. Security while happy if center deal. Plan room kind standard enough.\nCreate paper good camera agreement. Decide example rule few customer.",
+        "bio": "Consider nice know scientist media. Explain forget two. Outside answer although experience itself interview yard. Whole responsibility like power attention."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}

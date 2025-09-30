@@ -1,0 +1,25 @@
+{
+    "name": "April Thomas",
+    "age": 73,
+    "address": {
+        "street": "James Mountain",
+        "city": "Fisherton",
+        "state": "Georgia",
+        "zip": "19732"
+    },
+    "contact": {
+        "phone": "001-249-378-5478x72042",
+        "servicePhone": "800496528"
+    },
+    "birthday": "1952-28-01",
+    "ip": "93.172.134.239",
+    "foo": "bar",
+    "profile": {
+        "about": "Special memory ask forget window third. Result nor no street term.\nFront figure detail paper oil. Phone along part player foot.",
+        "bio": "Range success any possible change would. Face success heavy rise around board.\nParticipant require point quality. There between final ground. Green full their dream indicate save."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}

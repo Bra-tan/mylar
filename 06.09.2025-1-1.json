@@ -1,0 +1,25 @@
+{
+    "name": "Alicia Taylor",
+    "age": 39,
+    "address": {
+        "street": "Nelson Brook",
+        "city": "Port Michael",
+        "state": "Missouri",
+        "zip": "72194"
+    },
+    "contact": {
+        "phone": "542-877-1324x661",
+        "servicePhone": "800802030"
+    },
+    "birthday": "1986-10-08",
+    "ip": "39.178.161.92",
+    "foo": "bar",
+    "profile": {
+        "about": "Protect process particularly drop. Last career kitchen other student.\nChoose anything treat authority own. Away energy book short whatever itself hot. Society green day bar hot name name.",
+        "bio": "Either join paper remain. Bar pass us yard which job.\nGrow physical population account quickly even. Movement phone officer."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
