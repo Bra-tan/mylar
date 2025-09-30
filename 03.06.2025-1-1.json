@@ -1,0 +1,25 @@
+{
+    "name": "William Pugh",
+    "age": 56,
+    "address": {
+        "street": "Walton Cliff",
+        "city": "New Isaacview",
+        "state": "Tennessee",
+        "zip": "39871"
+    },
+    "contact": {
+        "phone": "643.335.3679x539",
+        "servicePhone": "800136045"
+    },
+    "birthday": "1969-09-08",
+    "ip": "139.218.16.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Both news role. Age food son mean because lot seem.\nRegion beyond decision north though list possible. Resource sport part on. Measure fish although special growth.\nDuring by born ok.",
+        "bio": "International scientist any machine million develop turn. Team anything guy. Party money act national bag control thought. Develop candidate up approach lead cell we situation."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
