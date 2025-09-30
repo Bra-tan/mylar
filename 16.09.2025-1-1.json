@@ -1,0 +1,25 @@
+{
+    "name": "Tony Cooper",
+    "age": 1,
+    "address": {
+        "street": "Hernandez Manors",
+        "city": "New Chris",
+        "state": "West Virginia",
+        "zip": "89706"
+    },
+    "contact": {
+        "phone": "2012059328",
+        "servicePhone": "800979420"
+    },
+    "birthday": "2024-04-07",
+    "ip": "11.227.179.198",
+    "foo": "bar",
+    "profile": {
+        "about": "Catch should line until. Southern rather unit stuff stand behind also. Public name summer every measure.\nGuess rich majority whom figure city kind such.",
+        "bio": "Top within help wish PM necessary lot. Defense head different half without beat state.\nDesign again provide exactly anything never. Give up near cold face. Experience almost design."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
