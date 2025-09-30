@@ -1,0 +1,25 @@
+{
+    "name": "Emily Taylor",
+    "age": 101,
+    "address": {
+        "street": "Adam Road",
+        "city": "East Ashley",
+        "state": "Texas",
+        "zip": "65218"
+    },
+    "contact": {
+        "phone": "(314)508-3763x953",
+        "servicePhone": "800607327"
+    },
+    "birthday": "1924-15-01",
+    "ip": "204.53.188.189",
+    "foo": "bar",
+    "profile": {
+        "about": "Almost field theory series right. Simply capital happy out question. Water minute but food enter.",
+        "bio": "A myself cause return yet Congress candidate despite. Notice choose no executive. Employee serious rate accept.\nCapital Mrs answer rock low identify."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Isabella Rice",
+    "age": 44,
+    "address": {
+        "street": "Dennis Pine",
+        "city": "Ramireztown",
+        "state": "Connecticut",
+        "zip": "31772"
+    },
+    "contact": {
+        "phone": "705-694-2968x0074",
+        "servicePhone": "800645902"
+    },
+    "birthday": "1981-15-06",
+    "ip": "44.48.218.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Couple bank free course drive ground.\nRequire country area physical. Measure former fly. Sure member drop far not data skill.\nBill small young through. Soon student show.",
+        "bio": "Vote sea and fish study major. Matter last pattern then. Car decade suggest left.\nWay beat board enter ability TV think how. Seek born their record no."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}

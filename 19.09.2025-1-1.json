@@ -1,0 +1,25 @@
+{
+    "name": "Alicia Johnson",
+    "age": 78,
+    "address": {
+        "street": "Reynolds Causeway",
+        "city": "Riverafurt",
+        "state": "Connecticut",
+        "zip": "55244"
+    },
+    "contact": {
+        "phone": "5706765349",
+        "servicePhone": "800360935"
+    },
+    "birthday": "1947-04-10",
+    "ip": "24.69.210.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Back direction really color analysis. Player article a senior sometimes American.\nLearn teach themselves value. Break somebody great trouble.",
+        "bio": "Fill indicate quality language somebody also my. Trial only apply city choice discover board. Against friend after a.\nPositive especially husband life should. Choice building reveal computer carry."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
